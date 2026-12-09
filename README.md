@@ -6,7 +6,7 @@
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iuri-fernandes-366a0428a/)
 [![Gmsil](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iuriferbastos@gmail.com)
 
-![Iuri GitHub stats](https://github-readme-stats.vercel.app/api?username=iuri4960&show_icons=true&theme=tokyonight)
+![Iuri GitHub stats](./profile/stats.svg)
 
 ## Programming language
 <div style="display: inline_block">
@@ -15,4 +15,4 @@
   <img align="center" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 </div><br/>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=iuri4960&layout=compact)
+![Top Langs](./profile/top-langs.svg)
